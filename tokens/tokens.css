@@ -1,0 +1,66 @@
+:root {
+  /* Raw Palette Colors */
+  --palette-slate-50: #f8fafc;
+  --palette-slate-100: #f1f5f9;
+  --palette-slate-200: #e2e8f0;
+  --palette-slate-300: #cbd5e1;
+  --palette-slate-400: #94a3b8;
+  --palette-slate-500: #64748b;
+  --palette-slate-600: #475569;
+  --palette-slate-700: #334155;
+  --palette-slate-800: #1e293b;
+  --palette-slate-900: #0f172a;
+  --palette-slate-950: #020617;
+
+  --palette-indigo-500: #6366f1;
+  --palette-indigo-600: #4f46e5;
+  --palette-indigo-700: #4338ca;
+
+  --palette-emerald-500: #10b981;
+  --palette-emerald-600: #059669;
+  --palette-amber-500: #f59e0b;
+  --palette-rose-500: #f43f5e;
+  --palette-rose-600: #e11d48;
+
+  /* Purpose Colors (Light Theme) */
+  --color-bg-canvas: var(--palette-slate-50);
+  --color-bg-surface: #ffffff;
+  --color-bg-subtle: var(--palette-slate-100);
+
+  --color-text-primary: var(--palette-slate-900);
+  --color-text-secondary: var(--palette-slate-600);
+  --color-text-muted: var(--palette-slate-500);
+  --color-text-inverse: #ffffff;
+
+  --color-border-default: var(--palette-slate-200);
+  --color-border-strong: var(--palette-slate-300);
+
+  --color-accent-primary: var(--palette-indigo-600);
+  --color-accent-hover: var(--palette-indigo-700);
+  --color-accent-subtle: #eef2ff;
+
+  --color-status-success: var(--palette-emerald-600);
+  --color-status-warning: var(--palette-amber-500);
+  --color-status-danger: var(--palette-rose-600);
+}
+
+[data-theme="dark"] {
+  --color-bg-canvas: var(--palette-slate-950);
+  --color-bg-surface: var(--palette-slate-900);
+  --color-bg-subtle: var(--palette-slate-800);
+
+  --color-text-primary: var(--palette-slate-50);
+  --color-text-secondary: var(--palette-slate-300);
+  --color-text-muted: var(--palette-slate-400);
+  --color-text-inverse: var(--palette-slate-950);
+
+  --color-border-default: var(--palette-slate-800);
+  --color-border-strong: var(--palette-slate-700);
+
+  --color-accent-primary: var(--palette-indigo-500);
+  --color-accent-hover: #818cf8;
+  --color-accent-subtle: rgba(99, 102, 241, 0.16);
+
+  --color-status-success: var(--palette-emerald-500);
+  --color-status-danger: var(--palette-rose-500);
+}
