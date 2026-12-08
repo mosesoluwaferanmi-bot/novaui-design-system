@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="./tokens/tokens.css" />
     <link rel="stylesheet" href="./styles/reset.css" />
     <link rel="stylesheet" href="./styles/showcase.css" />
+    <link rel="stylesheet" href="./components/button.css" />
   </head>
   <body>
     <header class="site-header">
@@ -19,6 +20,7 @@
           <a href="#colors">Colors</a>
           <a href="#typography">Typography</a>
           <a href="#spacing">Spacing</a>
+          <a href="#buttons">Buttons</a>
           <a href="#elevation">Elevation</a>
         </nav>
         <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">
@@ -155,6 +157,34 @@
           <div class="elevation-card" style="box-shadow: var(--shadow-lg)">
             <h3>Large</h3>
             <code>--shadow-lg</code>
+          </div>
+        </div>
+      </section>
+            <section id="buttons" class="section">
+        <div class="section-header">
+          <h2>Buttons</h2>
+          <p>Reusable button variants, sizes, and disabled state.</p>
+        </div>
+
+        <div class="type-list">
+          <div class="type-row">
+            <span class="type-meta">Variants</span>
+            <div style="display: flex; flex-wrap: wrap; gap: var(--space-3);">
+              <button type="button" class="btn btn--primary">Primary</button>
+              <button type="button" class="btn btn--secondary">Secondary</button>
+              <button type="button" class="btn btn--ghost">Ghost</button>
+              <button type="button" class="btn btn--danger">Danger</button>
+              <button type="button" class="btn btn--primary" disabled>Disabled</button>
+            </div>
+          </div>
+
+          <div class="type-row">
+            <span class="type-meta">Sizes</span>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3);">
+              <button type="button" class="btn btn--primary btn--sm">Small</button>
+              <button type="button" class="btn btn--primary">Medium</button>
+              <button type="button" class="btn btn--primary btn--lg">Large</button>
+            </div>
           </div>
         </div>
       </section>
