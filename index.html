@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaUI — Design System</title>
+    <link rel="stylesheet" href="./tokens/tokens.css" />
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/showcase.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="#" class="brand">
+          <span>NovaUI</span>
+          <span class="brand-badge">v0.1.0</span>
+        </a>
+        <nav class="header-nav" aria-label="Primary">
+          <a href="#colors">Colors</a>
+          <a href="#typography">Typography</a>
+          <a href="#spacing">Spacing</a>
+          <a href="#elevation">Elevation</a>
+        </nav>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">
+          Dark mode
+        </button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>A zero-dependency Vanilla Design System.</h1>
+        <p>
+          Built with CSS variables, semantic HTML, and plain JavaScript.
+        </p>
+      </section>
+
+      <section id="colors" class="section">
+        <div class="section-header">
+          <h2>Semantic Colors</h2>
+          <p>Automatically switch between Light and Dark mode.</p>
+        </div>
+        <div class="swatch-grid">
+          <article class="swatch-card">
+            <div class="swatch-preview" style="background: var(--color-bg-canvas)"></div>
+            <div class="swatch-meta">
+              <span class="swatch-name">Canvas</span>
+              <span class="swatch-code">--color-bg-canvas</span>
+            </div>
+          </article>
+          <article class="swatch-card">
+            <div class="swatch-preview" style="background: var(--color-bg-surface)"></div>
+            <div class="swatch-meta">
+              <span class="swatch-name">Surface</span>
+              <span class="swatch-code">--color-bg-surface</span>
+            </div>
+          </article>
+          <article class="swatch-card">
+            <div class="swatch-preview" style="background: var(--color-accent-primary)"></div>
+            <div class="swatch-meta">
+              <span class="swatch-name">Accent Primary</span>
+              <span class="swatch-code">--color-accent-primary</span>
+            </div>
+          </article>
+          <article class="swatch-card">
+            <div class="swatch-preview" style="background: var(--color-status-success)"></div>
+            <div class="swatch-meta">
+              <span class="swatch-name">Success</span>
+              <span class="swatch-code">--color-status-success</span>
+            </div>
+          </article>
+          <article class="swatch-card">
+            <div class="swatch-preview" style="background: var(--color-status-warning)"></div>
+            <div class="swatch-meta">
+              <span class="swatch-name">Warning</span>
+              <span class="swatch-code">--color-status-warning</span>
+            </div>
+          </article>
+          <article class="swatch-card">
+            <div class="swatch-preview" style="background: var(--color-status-danger)"></div>
+            <div class="swatch-meta">
+              <span class="swatch-name">Danger</span>
+              <span class="swatch-code">--color-status-danger</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="typography" class="section">
+        <div class="section-header">
+          <h2>Typography Scale</h2>
+          <p>Consistent text sizes using rem units.</p>
+        </div>
+        <div class="type-list">
+          <div class="type-row">
+            <span class="type-meta">--text-4xl (36px)</span>
+            <span style="font-size: var(--text-4xl); font-weight: var(--weight-bold);">Display Heading</span>
+          </div>
+          <div class="type-row">
+            <span class="type-meta">--text-2xl (24px)</span>
+            <span style="font-size: var(--text-2xl); font-weight: var(--weight-semibold);">Section Title</span>
+          </div>
+          <div class="type-row">
+            <span class="type-meta">--text-base (16px)</span>
+            <span style="font-size: var(--text-base);">Body text for comfortable reading.</span>
+          </div>
+          <div class="type-row">
+            <span class="type-meta">--text-sm (14px)</span>
+            <span style="font-size: var(--text-sm); color: var(--color-text-secondary);">Secondary label text</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="spacing" class="section">
+        <div class="section-header">
+          <h2>Spacing Scale</h2>
+          <p>4px base grid for clean alignment.</p>
+        </div>
+        <div class="spacing-list">
+          <div class="spacing-row"><span class="spacing-label">--space-2 (8px)</span><div class="spacing-bar" style="width: var(--space-2)"></div></div>
+          <div class="spacing-row"><span class="spacing-label">--space-4 (16px)</span><div class="spacing-bar" style="width: var(--space-4)"></div></div>
+          <div class="spacing-row"><span class="spacing-label">--space-6 (24px)</span><div class="spacing-bar" style="width: var(--space-6)"></div></div>
+          <div class="spacing-row"><span class="spacing-label">--space-8 (32px)</span><div class="spacing-bar" style="width: var(--space-8)"></div></div>
+          <div class="spacing-row"><span class="spacing-label">--space-12 (48px)</span><div class="spacing-bar" style="width: var(--space-12)"></div></div>
+          <div class="spacing-row"><span class="spacing-label">--space-16 (64px)</span><div class="spacing-bar" style="width: var(--space-16)"></div></div>
+        </div>
+      </section>
+
+      <section id="elevation" class="section">
+        <div class="section-header">
+          <h2>Elevation &amp; Shadows</h2>
+          <p>Depth levels for cards and popups.</p>
+        </div>
+        <div class="elevation-grid">
+          <div class="elevation-card" style="box-shadow: var(--shadow-sm)">
+            <h3>Small</h3>
+            <code>--shadow-sm</code>
+          </div>
+          <div class="elevation-card" style="box-shadow: var(--shadow-md)">
+            <h3>Medium</h3>
+            <code>--shadow-md</code>
+          </div>
+          <div class="elevation-card" style="box-shadow: var(--shadow-lg)">
+            <h3>Large</h3>
+            <code>--shadow-lg</code>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./js/theme.js"></script>
+  </body>
+</html>
