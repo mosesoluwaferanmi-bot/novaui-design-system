@@ -16,6 +16,8 @@
     <link rel="stylesheet" href="./components/avatar.css" />
     <link rel="stylesheet" href="./components/modal.css" />
     <link rel="stylesheet" href="./components/tab.css" />
+    <link rel="stylesheet" href="./components/accordion.css" />
+    <link rel="stylesheet" href="./components/dropdown.css" />
   </head>
   <body>
     <header class="site-header">
@@ -35,6 +37,7 @@
           <a href="#cards">Cards &amp; Avatars</a>
           <a href="#overlays">Modal</a>
           <a href="#tabs">Tabs</a>
+          <a href="#disclosure">Accordion &amp; Menu</a>
         </nav>
         <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">
           Dark mode
@@ -392,6 +395,49 @@
           </div>
         </div>
       </section>
+            <section id="disclosure" class="section">
+        <div class="section-header">
+          <h2>Accordion &amp; Dropdown Menu</h2>
+          <p>Collapsible FAQ panels and floating action menus.</p>
+        </div>
+
+        <div class="type-list">
+          <div class="accordion">
+            <details class="accordion-item" open>
+              <summary class="accordion-trigger">Does NovaUI require any frameworks?</summary>
+              <div class="accordion-content">
+                No—it is built with 100% plain HTML, CSS variables, and Vanilla JavaScript.
+              </div>
+            </details>
+            <details class="accordion-item">
+              <summary class="accordion-trigger">Does Dark Mode work across all components?</summary>
+              <div class="accordion-content">
+                Yes, every component uses semantic CSS tokens that adapt automatically.
+              </div>
+            </details>
+          </div>
+
+          <div class="type-row">
+            <span class="type-meta">Dropdown Menu</span>
+            <div class="dropdown" data-dropdown>
+              <button
+                type="button"
+                class="btn btn--secondary"
+                data-dropdown-trigger
+                aria-expanded="false"
+                aria-haspopup="menu"
+              >
+                Actions ▾
+              </button>
+              <div class="dropdown-menu" role="menu" data-dropdown-menu hidden>
+                <button type="button" class="dropdown-item" role="menuitem">Edit</button>
+                <button type="button" class="dropdown-item" role="menuitem">Duplicate</button>
+                <button type="button" class="dropdown-item" role="menuitem">Archive</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
         <div class="copy-toast" role="status" aria-live="polite" data-copy-toast></div>
 
@@ -399,5 +445,6 @@
     <script src="./js/showcase.js"></script>
     <script src="./js/modal.js"></script>
     <script src="./js/tabs.js"></script>
+    <script src="./js/dropdown.js"></script>
   </body>
 </html>
