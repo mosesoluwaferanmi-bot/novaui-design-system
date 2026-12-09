@@ -23,3 +23,23 @@ document.addEventListener("click", async (event) => {
     // Clipboard may be blocked on non-HTTPS or restricted contexts
   }
 });
+
+document.addEventListener("click", async (event) => {
+  const copyBtn = event.target.closest("[data-copy-code]");
+  if (!copyBtn) return;
+
+  const block = copyBtn.closest(".code-block");
+  const codeEl = block ? block.querySelector("code") : null;
+  if (!codeEl) return;
+
+  try {
+    await navigator.clipboard.writeText(codeEl.textContent.trim());
+    const original = copyBtn.textContent;
+    copyBtn.textContent = "Copied!";
+    setTimeout(() => {
+      copyBtn.textContent = original;
+    }, 1500);
+  } catch {
+    // Clipboard unavailable
+  }
+});
