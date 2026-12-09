@@ -20,6 +20,7 @@
     <link rel="stylesheet" href="./components/dropdown.css" />
     <link rel="stylesheet" href="./components/toast.css" />
     <link rel="stylesheet" href="./components/table.css" />
+    <link rel="stylesheet" href="./components/command.css" />
   </head>
   <body>
     <header class="site-header">
@@ -33,9 +34,14 @@
           <a href="#buttons">Components</a>
           <a href="#overlays">Interactive</a>
         </nav>
-        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">
-          Dark mode
-        </button>
+        <div style="display: flex; align-items: center; gap: var(--space-2);">
+          <button type="button" class="theme-toggle" data-cmd-open>
+            Search <span class="cmd-kbd">Ctrl+K</span>
+          </button>
+          <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">
+            Dark mode
+          </button>
+        </div>
       </div>
     </header>
 
@@ -523,6 +529,27 @@
       </section>
     </main>
         <div class="copy-toast" role="status" aria-live="polite" data-copy-toast></div>
+            <dialog id="command-palette" class="cmd-dialog" aria-label="Quick navigation">
+      <div class="cmd-input-wrap">
+        <input
+          type="search"
+          class="cmd-input"
+          placeholder="Jump to a section (e.g. buttons, modal, table)..."
+          data-cmd-input
+        />
+      </div>
+      <ul class="cmd-list">
+        <li><button type="button" class="cmd-item" data-cmd-target="#colors">Colors <span class="cmd-kbd">Foundations</span></button></li>
+        <li><button type="button" class="cmd-item" data-cmd-target="#typography">Typography <span class="cmd-kbd">Foundations</span></button></li>
+        <li><button type="button" class="cmd-item" data-cmd-target="#buttons">Buttons <span class="cmd-kbd">Components</span></button></li>
+        <li><button type="button" class="cmd-item" data-cmd-target="#feedback">Badges &amp; Alerts <span class="cmd-kbd">Components</span></button></li>
+        <li><button type="button" class="cmd-item" data-cmd-target="#forms">Forms <span class="cmd-kbd">Components</span></button></li>
+        <li><button type="button" class="cmd-item" data-cmd-target="#cards">Cards &amp; Avatars <span class="cmd-kbd">Components</span></button></li>
+        <li><button type="button" class="cmd-item" data-cmd-target="#overlays">Modal Dialog <span class="cmd-kbd">Interactive</span></button></li>
+        <li><button type="button" class="cmd-item" data-cmd-target="#tabs">Tabs <span class="cmd-kbd">Interactive</span></button></li>
+        <li><button type="button" class="cmd-item" data-cmd-target="#tables">Data Table <span class="cmd-kbd">Interactive</span></button></li>
+      </ul>
+    </dialog>
         <div class="toast-stack" aria-live="polite" data-toast-stack></div>
 
     <script src="./js/theme.js"></script>
@@ -532,5 +559,6 @@
     <script src="./js/dropdown.js"></script>
     <script src="./js/toast.js"></script>
     <script src="./js/table.js"></script>
+    <script src="./js/command.js"></script>
   </body>
 </html>
