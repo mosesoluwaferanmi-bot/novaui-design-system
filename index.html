@@ -15,6 +15,7 @@
     <link rel="stylesheet" href="./components/card.css" />
     <link rel="stylesheet" href="./components/avatar.css" />
     <link rel="stylesheet" href="./components/modal.css" />
+    <link rel="stylesheet" href="./components/tab.css" />
   </head>
   <body>
     <header class="site-header">
@@ -33,6 +34,7 @@
           <a href="#forms">Forms</a>
           <a href="#cards">Cards &amp; Avatars</a>
           <a href="#overlays">Modal</a>
+          <a href="#tabs">Tabs</a>
         </nav>
         <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">
           Dark mode
@@ -360,11 +362,42 @@
           </div>
         </dialog>
       </section>
+            <section id="tabs" class="section">
+        <div class="section-header">
+          <h2>Tabs</h2>
+          <p>Switch panels with mouse clicks or Left/Right arrow keys.</p>
+        </div>
+
+        <div class="tabs" data-tabs>
+          <div class="tab-list" role="tablist" aria-label="Component details">
+            <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="tab-overview" tabindex="0">
+              Overview
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-usage" tabindex="-1">
+              Usage
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="tab-a11y" tabindex="-1">
+              Accessibility
+            </button>
+          </div>
+
+          <div id="tab-overview" class="tab-panel" role="tabpanel">
+            Tabs organize related content into separate views without leaving the page.
+          </div>
+          <div id="tab-usage" class="tab-panel" role="tabpanel" hidden>
+            Use <code>role="tablist"</code>, <code>role="tab"</code>, and <code>role="tabpanel"</code> for clean semantics.
+          </div>
+          <div id="tab-a11y" class="tab-panel" role="tabpanel" hidden>
+            Supports keyboard navigation with Left and Right arrow keys out of the box.
+          </div>
+        </div>
+      </section>
     </main>
         <div class="copy-toast" role="status" aria-live="polite" data-copy-toast></div>
 
     <script src="./js/theme.js"></script>
     <script src="./js/showcase.js"></script>
     <script src="./js/modal.js"></script>
+    <script src="./js/tabs.js"></script>
   </body>
 </html>
