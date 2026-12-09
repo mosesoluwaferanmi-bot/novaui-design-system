@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="./components/button.css" />
     <link rel="stylesheet" href="./components/badge.css" />
     <link rel="stylesheet" href="./components/alert.css" />
+    <link rel="stylesheet" href="./components/input.css" />
   </head>
   <body>
     <header class="site-header">
@@ -25,6 +26,7 @@
           <a href="#buttons">Buttons</a>
           <a href="#elevation">Elevation</a>
           <a href="#feedback">Badges &amp; Alerts</a>
+          <a href="#forms">Forms</a>
         </nav>
         <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">
           Dark mode
@@ -226,6 +228,37 @@
               <strong class="alert-title">Error</strong>
               <p class="alert-desc">Could not connect to the server. Please try again.</p>
             </div>
+          </div>
+        </div>
+      </section>
+            <section id="forms" class="section">
+        <div class="section-header">
+          <h2>Form Inputs</h2>
+          <p>Text fields, textareas, and validation states.</p>
+        </div>
+
+        <div class="type-list">
+          <div class="field">
+            <label class="field-label" for="demo-email">Email address</label>
+            <input id="demo-email" type="email" class="input" placeholder="you@example.com" />
+            <span class="field-hint">We’ll never share your email.</span>
+          </div>
+
+          <div class="field field--success">
+            <label class="field-label" for="demo-user">Username</label>
+            <input id="demo-user" type="text" class="input" value="novaui_dev" />
+            <span class="field-hint">Username is available.</span>
+          </div>
+
+          <div class="field field--error">
+            <label class="field-label" for="demo-pass">Password</label>
+            <input id="demo-pass" type="password" class="input" value="123" />
+            <span class="field-hint">Password must be at least 8 characters.</span>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="demo-bio">Bio</label>
+            <textarea id="demo-bio" class="input" rows="3" placeholder="Tell us about your project..."></textarea>
           </div>
         </div>
       </section>
