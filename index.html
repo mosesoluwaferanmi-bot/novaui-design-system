@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="./styles/reset.css" />
     <link rel="stylesheet" href="./styles/showcase.css" />
     <link rel="stylesheet" href="./components/button.css" />
+    <link rel="stylesheet" href="./components/badge.css" />
+    <link rel="stylesheet" href="./components/alert.css" />
   </head>
   <body>
     <header class="site-header">
@@ -22,6 +24,7 @@
           <a href="#spacing">Spacing</a>
           <a href="#buttons">Buttons</a>
           <a href="#elevation">Elevation</a>
+          <a href="#feedback">Badges &amp; Alerts</a>
         </nav>
         <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">
           Dark mode
@@ -184,6 +187,44 @@
               <button type="button" class="btn btn--primary btn--sm">Small</button>
               <button type="button" class="btn btn--primary">Medium</button>
               <button type="button" class="btn btn--primary btn--lg">Large</button>
+            </div>
+          </div>
+        </div>
+      </section>
+            <section id="feedback" class="section">
+        <div class="section-header">
+          <h2>Badges &amp; Alerts</h2>
+          <p>Status pills and callout banners.</p>
+        </div>
+
+        <div class="type-list">
+          <div class="type-row">
+            <span class="type-meta">Badges</span>
+            <div style="display: flex; flex-wrap: wrap; gap: var(--space-2);">
+              <span class="badge badge--neutral">Neutral</span>
+              <span class="badge badge--accent">New</span>
+              <span class="badge badge--success">Active</span>
+              <span class="badge badge--warning">Pending</span>
+              <span class="badge badge--danger">Failed</span>
+            </div>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: var(--space-3);">
+            <div class="alert alert--info" role="status">
+              <strong class="alert-title">Heads up</strong>
+              <p class="alert-desc">Your design tokens automatically adapt to Dark Mode.</p>
+            </div>
+            <div class="alert alert--success" role="status">
+              <strong class="alert-title">Saved</strong>
+              <p class="alert-desc">Your profile settings were updated successfully.</p>
+            </div>
+            <div class="alert alert--warning" role="alert">
+              <strong class="alert-title">Warning</strong>
+              <p class="alert-desc">Your trial expires in 3 days.</p>
+            </div>
+            <div class="alert alert--danger" role="alert">
+              <strong class="alert-title">Error</strong>
+              <p class="alert-desc">Could not connect to the server. Please try again.</p>
             </div>
           </div>
         </div>

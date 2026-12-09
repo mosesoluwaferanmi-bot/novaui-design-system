@@ -1,0 +1,37 @@
+/* Base Alert Banner */
+.alert {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-default);
+  border-left-width: 4px;
+  background-color: var(--color-bg-surface);
+  font-size: var(--text-sm);
+}
+
+.alert-title {
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.alert-desc {
+  color: var(--color-text-secondary);
+}
+
+.alert--info {
+  border-left-color: var(--color-accent-primary);
+}
+
+.alert--success {
+  border-left-color: var(--color-status-success);
+}
+
+.alert--warning {
+  border-left-color: var(--color-status-warning);
+}
+
+.alert--danger {
+  border-left-color: var(--color-status-danger);
+}
