@@ -19,6 +19,7 @@
     <link rel="stylesheet" href="./components/accordion.css" />
     <link rel="stylesheet" href="./components/dropdown.css" />
     <link rel="stylesheet" href="./components/toast.css" />
+    <link rel="stylesheet" href="./components/table.css" />
   </head>
   <body>
     <header class="site-header">
@@ -467,6 +468,59 @@
           </div>
         </div>
       </section>
+            <section id="tables" class="section" data-table-widget>
+        <div class="section-header">
+          <h2>Data Table</h2>
+          <p>Type to filter rows and click column headers to sort.</p>
+        </div>
+
+        <div class="table-toolbar">
+          <input
+            type="search"
+            class="input table-search"
+            placeholder="Search team members..."
+            data-table-search
+            aria-label="Search team members"
+          />
+        </div>
+
+        <div class="table-wrap">
+          <table class="table">
+            <thead>
+              <tr>
+                <th><button type="button" class="table-sort" data-sort-col="0">Name ↕</button></th>
+                <th><button type="button" class="table-sort" data-sort-col="1">Role ↕</button></th>
+                <th><button type="button" class="table-sort" data-sort-col="2">Status ↕</button></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-row>
+                <td>Moses O.</td>
+                <td>Frontend Lead</td>
+                <td><span class="badge badge--success">Active</span></td>
+              </tr>
+              <tr data-row>
+                <td>Amara K.</td>
+                <td>Product Designer</td>
+                <td><span class="badge badge--accent">Online</span></td>
+              </tr>
+              <tr data-row>
+                <td>Tunde B.</td>
+                <td>Backend Engineer</td>
+                <td><span class="badge badge--warning">Away</span></td>
+              </tr>
+              <tr data-row>
+                <td>Zainab A.</td>
+                <td>QA Engineer</td>
+                <td><span class="badge badge--neutral">Offline</span></td>
+              </tr>
+              <tr data-table-empty hidden>
+                <td colspan="3" class="table-empty">No matching results found.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
     </main>
         <div class="copy-toast" role="status" aria-live="polite" data-copy-toast></div>
         <div class="toast-stack" aria-live="polite" data-toast-stack></div>
@@ -477,5 +531,6 @@
     <script src="./js/tabs.js"></script>
     <script src="./js/dropdown.js"></script>
     <script src="./js/toast.js"></script>
+    <script src="./js/table.js"></script>
   </body>
 </html>
