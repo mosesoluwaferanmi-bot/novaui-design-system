@@ -2,8 +2,14 @@
   position: sticky;
   top: 0;
   z-index: 20;
-  background-color: var(--color-bg-surface);
+  background-color: rgba(255, 255, 255, 0.78);
+  backdrop-filter: saturate(180%) blur(14px);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
   border-bottom: 1px solid var(--color-border-default);
+}
+
+[data-theme="dark"] .site-header {
+  background-color: rgba(15, 23, 42, 0.78);
 }
 
 .header-inner {
@@ -76,6 +82,7 @@
 .hero h1 {
   font-size: var(--text-4xl);
   line-height: var(--leading-tight);
+  letter-spacing: -0.025em;
   margin-bottom: var(--space-4);
 }
 
@@ -94,6 +101,7 @@
 
 .section-header h2 {
   font-size: var(--text-2xl);
+  letter-spacing: -0.02em;
   margin-bottom: var(--space-1);
 }
 
@@ -275,6 +283,36 @@
   font-size: var(--text-xs);
   line-height: 1.6;
   color: var(--color-text-primary);
+}
+
+/* Site Footer */
+.site-footer {
+  border-top: 1px solid var(--color-border-default);
+  background-color: var(--color-bg-surface);
+  margin-top: var(--space-12);
+}
+
+.footer-inner {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding: var(--space-6);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.footer-inner a {
+  color: var(--color-accent-primary);
+  text-decoration: none;
+  font-weight: var(--weight-medium);
+}
+
+.footer-inner a:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 640px) {
