@@ -11,7 +11,9 @@
     <link rel="stylesheet" href="./components/badge.css" />
     <link rel="stylesheet" href="./components/alert.css" />
     <link rel="stylesheet" href="./components/input.css" />
-    <link rel="stylesheet" href="./components/controls.css"/>
+    <link rel="stylesheet" href="./components/controls.css" />
+    <link rel="stylesheet" href="./components/card.css" />
+    <link rel="stylesheet" href="./components/avatar.css" />
   </head>
   <body>
     <header class="site-header">
@@ -28,6 +30,7 @@
           <a href="#elevation">Elevation</a>
           <a href="#feedback">Badges &amp; Alerts</a>
           <a href="#forms">Forms</a>
+          <a href="#cards">Cards &amp; Avatars</a>
         </nav>
         <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">
           Dark mode
@@ -285,6 +288,45 @@
               </label>
             </div>
           </div>
+        </div>
+      </section>
+            <section id="cards" class="section">
+        <div class="section-header">
+          <h2>Cards &amp; Avatars</h2>
+          <p>Content containers and user profile circles.</p>
+        </div>
+
+        <div class="elevation-grid">
+          <article class="card">
+            <div class="card-header">
+              <div style="display: flex; align-items: center; gap: var(--space-3);">
+                <span class="avatar">MO</span>
+                <div>
+                  <h3 class="card-title">Moses O.</h3>
+                  <span class="field-hint">Frontend Developer</span>
+                </div>
+              </div>
+              <span class="badge badge--success">Online</span>
+            </div>
+            <div class="card-body">
+              Building a zero-dependency Vanilla Design System from scratch.
+            </div>
+            <div class="card-footer">
+              <button type="button" class="btn btn--ghost btn--sm">Message</button>
+              <button type="button" class="btn btn--primary btn--sm">Follow</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-header">
+              <h3 class="card-title">Avatar Sizes</h3>
+            </div>
+            <div class="card-body" style="display: flex; align-items: center; gap: var(--space-4);">
+              <span class="avatar avatar--sm">SM</span>
+              <span class="avatar">MD</span>
+              <span class="avatar avatar--lg">LG</span>
+            </div>
+          </article>
         </div>
       </section>
     </main>
