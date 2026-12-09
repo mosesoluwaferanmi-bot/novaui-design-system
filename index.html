@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="./components/badge.css" />
     <link rel="stylesheet" href="./components/alert.css" />
     <link rel="stylesheet" href="./components/input.css" />
+    <link rel="stylesheet" href="./components/controls.css"/>
   </head>
   <body>
     <header class="site-header">
@@ -259,6 +260,30 @@
           <div class="field">
             <label class="field-label" for="demo-bio">Bio</label>
             <textarea id="demo-bio" class="input" rows="3" placeholder="Tell us about your project..."></textarea>
+          </div>
+                    <div class="type-row">
+            <span class="type-meta">Selection Controls</span>
+            <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6);">
+              <label class="control">
+                <input type="checkbox" checked />
+                <span>Remember me</span>
+              </label>
+
+              <label class="control">
+                <input type="radio" name="plan" checked />
+                <span>Free plan</span>
+              </label>
+
+              <label class="control">
+                <input type="radio" name="plan" />
+                <span>Pro plan</span>
+              </label>
+
+              <label class="switch">
+                <input type="checkbox" class="switch-input" checked />
+                <span>Email alerts</span>
+              </label>
+            </div>
           </div>
         </div>
       </section>
