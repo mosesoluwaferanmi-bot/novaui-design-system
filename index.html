@@ -18,6 +18,7 @@
     <link rel="stylesheet" href="./components/tab.css" />
     <link rel="stylesheet" href="./components/accordion.css" />
     <link rel="stylesheet" href="./components/dropdown.css" />
+    <link rel="stylesheet" href="./components/toast.css" />
   </head>
   <body>
     <header class="site-header">
@@ -38,6 +39,7 @@
           <a href="#overlays">Modal</a>
           <a href="#tabs">Tabs</a>
           <a href="#disclosure">Accordion &amp; Menu</a>
+          <a href="#toasts">Toasts</a>
         </nav>
         <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false">
           Dark mode
@@ -438,13 +440,51 @@
           </div>
         </div>
       </section>
+            <section id="toasts" class="section">
+        <div class="section-header">
+          <h2>Toast Notifications</h2>
+          <p>Click any button to trigger a stacked auto-dismissing toast.</p>
+        </div>
+
+        <div class="type-row">
+          <span class="type-meta">Triggers</span>
+          <div style="display: flex; flex-wrap: wrap; gap: var(--space-3);">
+            <button
+              type="button"
+              class="btn btn--secondary"
+              data-toast-message="New update available."
+              data-toast-variant="info"
+            >
+              Show Info
+            </button>
+            <button
+              type="button"
+              class="btn btn--primary"
+              data-toast-message="Changes saved successfully!"
+              data-toast-variant="success"
+            >
+              Show Success
+            </button>
+            <button
+              type="button"
+              class="btn btn--danger"
+              data-toast-message="Failed to delete item."
+              data-toast-variant="danger"
+            >
+              Show Error
+            </button>
+          </div>
+        </div>
+      </section>
     </main>
         <div class="copy-toast" role="status" aria-live="polite" data-copy-toast></div>
+        <div class="toast-stack" aria-live="polite" data-toast-stack></div>
 
     <script src="./js/theme.js"></script>
     <script src="./js/showcase.js"></script>
     <script src="./js/modal.js"></script>
     <script src="./js/tabs.js"></script>
     <script src="./js/dropdown.js"></script>
+    <script src="./js/toast.js"></script>
   </body>
 </html>
